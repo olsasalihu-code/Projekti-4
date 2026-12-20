@@ -35,4 +35,26 @@ Sistemi mundëson ruajtjen dhe menaxhimin e të dhënave të studentëve, regjis
 
 ## Përfundimi
 
+## Si të kontribuoni në projekt
+
+1. Klononi repository-n në kompjuter.
+2. Krijoni branch-in tuaj.
+3. Bëni ndryshimet në kod.
+4. Ruani ndryshimet dhe bëni commit.
+5. Publikoni ndryshimet me push.
+6. Hapni një Pull Request për shqyrtim.
+7. Pas aprovimit, ndryshimet bashkohen në branch-in main.
+
+## Si të ekzekutohet programi
+
+1. Hapni projektin në Visual Studio Code.
+2. Hapni terminalin.
+3. Kompiloni programin me komandën:
+
+   g++ main.cpp -o main.exe
+
+4. Ekzekutoni programin me:
+
+   .\main.exe
+
 Ky projekt na ka ndihmuar të praktikojmë njohuritë në gjuhën programuese C++, si dhe të përdorim Git dhe GitHub për organizimin dhe menaxhimin e projektit në grup.
