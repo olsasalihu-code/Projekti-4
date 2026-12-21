@@ -32,7 +32,12 @@ Sistemi mundëson ruajtjen dhe menaxhimin e të dhënave të studentëve, regjis
 2. Ornela Gegaj
 3. Mendil Bislimi
 4. Flor Gashi
+   
+## Kontributi i Ornelës
 
+- Kontribut në organizimin e projektit.
+- Përditësimi i dokumentacionit README.
+- Kontrollimi i strukturës dhe përmbajtjes së projektit.
 ## Përfundimi
 
 Ky projekt na ka ndihmuar të praktikojmë njohuritë në gjuhën programuese C++, si dhe të përdorim Git dhe GitHub për organizimin dhe menaxhimin e projektit në grup.
